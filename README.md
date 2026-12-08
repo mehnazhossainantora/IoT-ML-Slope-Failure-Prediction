@@ -10,7 +10,7 @@ This repository contains **only Algorithms 1-3** of the published paper, focusin
 - Algorithm 2: Long Short-Term Memory (LSTM)
 - Algorithm 3: Support Vector Machine (SVM)
 
-This repository includes the machine learning implementations, experimental results, and the balanced hydrological dataset associated with Algorithms 1–3 of the published paper.
+This repository includes the machine learning implementations, experimental results, and the balanced hydrological dataset associated with Algorithms 1-3 of the published paper.
 
 ## Dataset
 
